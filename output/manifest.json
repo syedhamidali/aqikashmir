@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:31:25.210Z",
+  "updatedAt": "2027-01-01T00:08:15.647Z",
   "source": "https://open-meteo.com/en/docs/air-quality-api",
   "model": "ECMWF CAMS global atmospheric composition",
   "fields": [
@@ -829,6 +829,7 @@
     "aqi-20261228.csv",
     "aqi-20261229.csv",
     "aqi-20261230.csv",
-    "aqi-20261231.csv"
+    "aqi-20261231.csv",
+    "aqi-20270101.csv"
   ]
 }
